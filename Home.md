@@ -1,0 +1,1 @@
+FooVM was a simple project just for fun. We are now working on a new bytecode spec that will allow for more complex programs and cleaner code.
